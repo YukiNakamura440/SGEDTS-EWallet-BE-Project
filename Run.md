@@ -20,7 +20,8 @@ If you haven't insatlled Maven on your machine then use below command:
  ## 3. Run Spring Boot Project
  Use below command to run Spring boot application:
  ```
- mvn spring-boot:run
+ mvn spring-boot:run dev
+ 
  ```
  Once you run Spring boot application, Hibernate will create the database tables autimatically.
  However, you can refer to DDL scritp for all tables here:
